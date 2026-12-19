@@ -1,0 +1,6 @@
+{
+  "name": "AFTERFLASH — The Y2K Camera Lab",
+  "description": "Transform modern photographs into authentic 2000–2008 digital camera, CCD flash, pocket phone, and early internet photographs directly inside your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
